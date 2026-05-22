@@ -1,0 +1,306 @@
+{
+    "data": {
+        "product": {
+            "id": "gid://shopify/Product/9177924763899",
+            "handle": "neroyo",
+            "title": "NEROYO",
+            "vendor": "Green Woven Patch Block Check Slim Fit Casual Shirt",
+            "availableForSale": true,
+            "onlineStoreUrl": "https://thebearhouse.com/products/neroyo",
+            "tags": [
+                "Casual",
+                "Check",
+                "Collection_Casual_Outings",
+                "Collection_Smart_Casual",
+                "Cotton",
+                "Full Sleeve",
+                "Green",
+                "made in india",
+                "Plain",
+                "Shirts",
+                "shirtSlimFit",
+                "Slim Fit",
+                "Spread Collar",
+                "Test"
+            ],
+            "publishedAt": "2025-11-21T09:57:29Z",
+            "priceRange": {
+                "maxVariantPrice": {
+                    "amount": "1699.0"
+                },
+                "minVariantPrice": {
+                    "amount": "1699.0"
+                }
+            },
+            "featuredImage": {
+                "id": "gid://shopify/ProductImage/48534347514107",
+                "url": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TBH-NEROYO-GR_1.jpg?v=1763718955"
+            },
+            "options": [
+                {
+                    "id": "gid://shopify/ProductOption/11900288139515",
+                    "name": "Size",
+                    "values": [
+                        "S",
+                        "M",
+                        "L",
+                        "XL",
+                        "XXL",
+                        "3XL"
+                    ],
+                    "optionValues": [
+                        {
+                            "id": "gid://shopify/ProductOptionValue/4170210279675",
+                            "name": "S"
+                        },
+                        {
+                            "id": "gid://shopify/ProductOptionValue/4170210246907",
+                            "name": "M"
+                        },
+                        {
+                            "id": "gid://shopify/ProductOptionValue/4170210214139",
+                            "name": "L"
+                        },
+                        {
+                            "id": "gid://shopify/ProductOptionValue/4170210312443",
+                            "name": "XL"
+                        },
+                        {
+                            "id": "gid://shopify/ProductOptionValue/4170210345211",
+                            "name": "XXL"
+                        },
+                        {
+                            "id": "gid://shopify/ProductOptionValue/4170210181371",
+                            "name": "3XL"
+                        }
+                    ]
+                }
+            ],
+            "images": {
+                "nodes": [
+                    {
+                        "id": "gid://shopify/ProductImage/48534347514107",
+                        "url": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TBH-NEROYO-GR_1.jpg?v=1763718955",
+                        "altText": null
+                    },
+                    {
+                        "id": "gid://shopify/ProductImage/48534347579643",
+                        "url": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TBH-NEROYO-GR_3.jpg?v=1763718955",
+                        "altText": null
+                    },
+                    {
+                        "id": "gid://shopify/ProductImage/48534347612411",
+                        "url": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TBH-NEROYO-GR_4.jpg?v=1763718955",
+                        "altText": null
+                    },
+                    {
+                        "id": "gid://shopify/ProductImage/48534347645179",
+                        "url": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TBH-NEROYO-GR_5.jpg?v=1763718954",
+                        "altText": null
+                    },
+                    {
+                        "id": "gid://shopify/ProductImage/48534347677947",
+                        "url": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TBH-NEROYO-GR_6.jpg?v=1763718955",
+                        "altText": null
+                    },
+                    {
+                        "id": "gid://shopify/ProductImage/48534347710715",
+                        "url": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TBH-NEROYO-GR_7.jpg?v=1763718955",
+                        "altText": null
+                    },
+                    {
+                        "id": "gid://shopify/ProductImage/48534347743483",
+                        "url": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TBH-NEROYO-GR_8.jpg?v=1763718955",
+                        "altText": null
+                    },
+                    {
+                        "id": "gid://shopify/ProductImage/48534347776251",
+                        "url": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TBH-NEROYO-GR_9.jpg?v=1763718955",
+                        "altText": null
+                    }
+                ]
+            },
+            "variants": {
+                "nodes": [
+                    {
+                        "id": "gid://shopify/ProductVariant/47718534152443",
+                        "availableForSale": true,
+                        "compareAtPrice": {
+                            "currencyCode": "INR",
+                            "amount": "1699.0"
+                        },
+                        "selectedOptions": [
+                            {
+                                "name": "Size",
+                                "value": "S"
+                            }
+                        ],
+                        "currentlyNotInStock": false,
+                        "featured_image": {
+                            "id": "gid://shopify/ProductImage/48534347514107",
+                            "src": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TBH-NEROYO-GR_1.jpg?v=1763718955",
+                            "altText": null
+                        },
+                        "price": {
+                            "currencyCode": "INR",
+                            "amount": "1699.0"
+                        },
+                        "title": "S",
+                        "sku": "TBH-NEROYO-GR-S"
+                    },
+                    {
+                        "id": "gid://shopify/ProductVariant/47718534185211",
+                        "availableForSale": true,
+                        "compareAtPrice": {
+                            "currencyCode": "INR",
+                            "amount": "1699.0"
+                        },
+                        "selectedOptions": [
+                            {
+                                "name": "Size",
+                                "value": "M"
+                            }
+                        ],
+                        "currentlyNotInStock": false,
+                        "featured_image": {
+                            "id": "gid://shopify/ProductImage/48534347514107",
+                            "src": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TBH-NEROYO-GR_1.jpg?v=1763718955",
+                            "altText": null
+                        },
+                        "price": {
+                            "currencyCode": "INR",
+                            "amount": "1699.0"
+                        },
+                        "title": "M",
+                        "sku": "TBH-NEROYO-GR-M"
+                    },
+                    {
+                        "id": "gid://shopify/ProductVariant/47718534217979",
+                        "availableForSale": true,
+                        "compareAtPrice": {
+                            "currencyCode": "INR",
+                            "amount": "1699.0"
+                        },
+                        "selectedOptions": [
+                            {
+                                "name": "Size",
+                                "value": "L"
+                            }
+                        ],
+                        "currentlyNotInStock": false,
+                        "featured_image": {
+                            "id": "gid://shopify/ProductImage/48534347514107",
+                            "src": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TBH-NEROYO-GR_1.jpg?v=1763718955",
+                            "altText": null
+                        },
+                        "price": {
+                            "currencyCode": "INR",
+                            "amount": "1699.0"
+                        },
+                        "title": "L",
+                        "sku": "TBH-NEROYO-GR-L"
+                    },
+                    {
+                        "id": "gid://shopify/ProductVariant/47718534250747",
+                        "availableForSale": true,
+                        "compareAtPrice": {
+                            "currencyCode": "INR",
+                            "amount": "1699.0"
+                        },
+                        "selectedOptions": [
+                            {
+                                "name": "Size",
+                                "value": "XL"
+                            }
+                        ],
+                        "currentlyNotInStock": false,
+                        "featured_image": {
+                            "id": "gid://shopify/ProductImage/48534347514107",
+                            "src": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TBH-NEROYO-GR_1.jpg?v=1763718955",
+                            "altText": null
+                        },
+                        "price": {
+                            "currencyCode": "INR",
+                            "amount": "1699.0"
+                        },
+                        "title": "XL",
+                        "sku": "TBH-NEROYO-GR-XL"
+                    },
+                    {
+                        "id": "gid://shopify/ProductVariant/47718534283515",
+                        "availableForSale": true,
+                        "compareAtPrice": {
+                            "currencyCode": "INR",
+                            "amount": "1699.0"
+                        },
+                        "selectedOptions": [
+                            {
+                                "name": "Size",
+                                "value": "XXL"
+                            }
+                        ],
+                        "currentlyNotInStock": false,
+                        "featured_image": {
+                            "id": "gid://shopify/ProductImage/48534347514107",
+                            "src": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TBH-NEROYO-GR_1.jpg?v=1763718955",
+                            "altText": null
+                        },
+                        "price": {
+                            "currencyCode": "INR",
+                            "amount": "1699.0"
+                        },
+                        "title": "XXL",
+                        "sku": "TBH-NEROYO-GR-XXL"
+                    },
+                    {
+                        "id": "gid://shopify/ProductVariant/47718534316283",
+                        "availableForSale": true,
+                        "compareAtPrice": {
+                            "currencyCode": "INR",
+                            "amount": "1699.0"
+                        },
+                        "selectedOptions": [
+                            {
+                                "name": "Size",
+                                "value": "3XL"
+                            }
+                        ],
+                        "currentlyNotInStock": false,
+                        "featured_image": {
+                            "id": "gid://shopify/ProductImage/48534347514107",
+                            "src": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TBH-NEROYO-GR_1.jpg?v=1763718955",
+                            "altText": null
+                        },
+                        "price": {
+                            "currencyCode": "INR",
+                            "amount": "1699.0"
+                        },
+                        "title": "3XL",
+                        "sku": "TBH-NEROYO-GR-3XL"
+                    }
+                ],
+                "pageInfo": {
+                    "hasNextPage": false,
+                    "endCursor": "eyJsYXN0X2lkIjo0NzcxODUzNDMxNjI4MywibGFzdF92YWx1ZSI6Niwib2Zmc2V0Ijo1fQ=="
+                }
+            },
+            "compareAtPriceRange": {
+                "maxVariantPrice": {
+                    "amount": "1699.0"
+                },
+                "minVariantPrice": {
+                    "amount": "1699.0"
+                }
+            }
+        }
+    },
+    "extensions": {
+        "context": {
+            "country": "IN",
+            "language": "EN"
+        },
+        "cost": {
+            "requestedQueryCost": 89
+        }
+    }
+}
